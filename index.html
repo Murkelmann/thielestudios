@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Thielestudios</title>
-  <meta name="description" content="Thielestudios — kleine Studios von Mirko Thiele." />
+  <meta name="description" content="Thielestudios — hier entstehen Dinge." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
@@ -14,7 +14,6 @@
       --cream:  #E7E1D6;
       --paper:  #FBF8F2;
       --accent: #C65A3C;
-      --sage:   #6B8F7A;
       --muted:  #6B6B6B;
     }
     * { box-sizing: border-box; }
@@ -29,168 +28,127 @@
       min-height: 100%;
       display: flex;
       flex-direction: column;
-    }
-    .hero {
-      position: relative;
-      padding: 4rem 1.5rem 3rem;
       background-image:
-        linear-gradient(180deg, rgba(31,42,68,0.15) 0%, rgba(231,225,214,0.4) 50%, rgba(231,225,214,1) 100%),
+        linear-gradient(180deg, rgba(31,42,68,0.18) 0%, rgba(231,225,214,0.5) 55%, rgba(231,225,214,1) 100%),
         url('./hero.webp');
       background-size: cover;
-      background-position: center;
+      background-position: center top;
+      background-attachment: fixed;
+    }
+    .hero {
+      padding: 5rem 1.5rem 2rem;
       text-align: center;
-    }
-    .skyline {
-      width: 280px;
-      max-width: 80%;
-      margin: 0 auto 1rem;
-      opacity: 0.85;
-      filter: drop-shadow(0 2px 8px rgba(0,0,0,0.25));
-    }
-    .eyebrow {
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin: 0 0 0.25rem;
     }
     .logo {
       font-family: 'Caveat', cursive;
-      font-size: clamp(3.5rem, 9vw, 5.5rem);
+      font-size: clamp(4rem, 12vw, 6.5rem);
       line-height: 1;
       color: var(--ink);
       margin: 0;
+      text-shadow: 0 2px 12px rgba(255,255,255,0.4);
     }
     .welcome {
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
-      font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+      font-size: clamp(1.25rem, 3vw, 1.65rem);
       color: var(--ink);
-      opacity: 0.75;
+      opacity: 0.85;
       margin: 0.5rem 0 0;
     }
     main {
       flex: 1;
-      max-width: 720px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 2rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem 1.5rem 2rem;
     }
-    h2 {
+    .tagline {
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: 1.5rem;
-      margin: 0 0 1.5rem;
+      font-style: italic;
+      font-size: clamp(1.5rem, 4vw, 2.25rem);
       color: var(--ink);
-      letter-spacing: 0.01em;
+      opacity: 0.7;
+      text-align: center;
+      margin: 0;
+      max-width: 32ch;
+      line-height: 1.3;
     }
-    .studios {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1rem;
+    footer {
+      padding: 2rem 1.5rem 2.5rem;
+      text-align: center;
     }
-    @media (min-width: 600px) {
-      .studios { grid-template-columns: 1fr 1fr; }
-    }
-    .studio {
-      display: block;
+    .director-card {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
       background: var(--paper);
-      border: 1px solid rgba(31,42,68,0.1);
-      border-radius: 1rem;
-      padding: 1.5rem;
+      border: 1px solid rgba(31,42,68,0.12);
+      border-radius: 9999px;
+      padding: 0.6rem 1.25rem 0.6rem 0.6rem;
       text-decoration: none;
       color: var(--ink);
       transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
-      box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
     }
-    .studio:hover {
+    .director-card:hover {
       border-color: var(--accent);
       transform: translateY(-2px);
-      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
     }
-    .studio-icon {
-      font-size: 1.75rem;
-      margin-bottom: 0.5rem;
+    .director-card img {
+      height: 40px;
+      width: auto;
       display: block;
     }
-    .studio-name {
-      font-family: 'Caveat', cursive;
-      font-size: 2rem;
-      line-height: 1;
-      color: var(--ink);
-      margin: 0 0 0.25rem;
+    .director-card .text {
+      text-align: left;
+      line-height: 1.2;
     }
-    .studio-desc {
-      font-size: 0.875rem;
-      color: var(--muted);
-      margin: 0;
-      line-height: 1.45;
-    }
-    .studio-url {
-      display: inline-block;
-      margin-top: 0.75rem;
-      font-size: 0.7rem;
+    .director-card .eyebrow {
+      font-size: 0.65rem;
       font-weight: 600;
-      letter-spacing: 0.15em;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--accent);
+      display: block;
     }
-    footer {
-      text-align: center;
-      padding: 2rem 1.5rem 3rem;
+    .director-card .name {
+      font-family: 'Caveat', cursive;
+      font-size: 1.6rem;
+      color: var(--ink);
+      line-height: 1;
+      margin-top: 0.1rem;
+      display: block;
+    }
+    .hint {
       font-size: 0.85rem;
       color: var(--muted);
-    }
-    footer a {
-      color: var(--ink);
-      text-decoration: none;
-      border-bottom: 1px solid rgba(31,42,68,0.25);
-      padding-bottom: 1px;
-      transition: color 0.2s, border-color 0.2s;
-    }
-    footer a:hover {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-    }
-    .footer-tag {
-      font-family: 'Caveat', cursive;
-      font-size: 1.5rem;
-      color: var(--ink);
-      opacity: 0.6;
-      margin-bottom: 0.5rem;
+      margin: 0 0 1rem;
+      font-style: italic;
     }
   </style>
 </head>
 <body>
   <div class="page">
     <header class="hero">
-      <img class="skyline" src="./skyline.png" alt="Hamburg-Skyline" />
-      <p class="eyebrow">Hamburg</p>
       <h1 class="logo">Thielestudios</h1>
       <p class="welcome">Willkommen!</p>
     </header>
 
     <main>
-      <h2>— Kleine Studios —</h2>
-      <div class="studios">
-        <a class="studio" href="https://abendwuerfel.thielestudios.de">
-          <span class="studio-icon">🎲</span>
-          <h3 class="studio-name">Abendwürfel</h3>
-          <p class="studio-desc">Wer ist da, was essen wir. Eine kleine App für drei Leute auf Hamburg-Besuch.</p>
-          <span class="studio-url">abendwuerfel.thielestudios.de →</span>
-        </a>
-        <a class="studio" href="https://tt.thielestudios.de">
-          <span class="studio-icon">🎬</span>
-          <h3 class="studio-name">TT App</h3>
-          <p class="studio-desc">Werkzeug-Sammlung, im Hintergrund.</p>
-          <span class="studio-url">tt.thielestudios.de →</span>
-        </a>
-      </div>
+      <p class="tagline">Hier entstehen Dinge…</p>
     </main>
 
     <footer>
-      <div class="footer-tag">bis bald</div>
-      <p>Mehr über mich: <a href="https://www.deinmirko.de">deinmirko.de</a></p>
+      <p class="hint">Mehr über mich? Klick auf den Studiodirektor.</p>
+      <a class="director-card" href="https://www.deinmirko.de" target="_blank" rel="noreferrer">
+        <img src="./bodie.png" alt="Mirko" />
+        <span class="text">
+          <span class="eyebrow">Studiodirektor</span>
+          <span class="name">Mirko</span>
+        </span>
+      </a>
     </footer>
   </div>
 </body>
