@@ -28,55 +28,77 @@
       min-height: 100%;
       display: flex;
       flex-direction: column;
-      background-image:
-        linear-gradient(180deg, rgba(31,42,68,0.18) 0%, rgba(231,225,214,0.5) 55%, rgba(231,225,214,1) 100%),
-        url('./hero.webp');
-      background-size: cover;
-      background-position: center top;
-      background-attachment: fixed;
     }
     .hero {
-      padding: 5rem 1.5rem 2rem;
-      text-align: center;
-    }
-    .logo {
-      font-family: 'Caveat', cursive;
-      font-size: clamp(4rem, 12vw, 6.5rem);
-      line-height: 1;
-      color: var(--ink);
-      margin: 0;
-      text-shadow: 0 2px 12px rgba(255,255,255,0.4);
-    }
-    .welcome {
-      font-family: 'Playfair Display', Georgia, serif;
-      font-style: italic;
-      font-size: clamp(1.25rem, 3vw, 1.65rem);
-      color: var(--ink);
-      opacity: 0.85;
-      margin: 0.5rem 0 0;
-    }
-    main {
-      flex: 1;
+      position: relative;
+      min-height: 62vh;
+      padding: 4rem 1.5rem 5rem;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 1rem 1.5rem 2rem;
+      text-align: center;
+      background-image:
+        linear-gradient(180deg, rgba(31,42,68,0.18) 0%, rgba(231,225,214,0.05) 45%, rgba(231,225,214,0.85) 92%, rgba(231,225,214,1) 100%),
+        url('./hero.webp');
+      background-size: cover;
+      background-position: center 35%;
+    }
+    .eyebrow {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 0.5rem;
+      text-shadow: 0 1px 8px rgba(255,255,255,0.5);
+    }
+    .logo {
+      font-family: 'Caveat', cursive;
+      font-size: clamp(4.5rem, 14vw, 7.5rem);
+      line-height: 0.95;
+      color: var(--ink);
+      margin: 0;
+      text-shadow: 0 2px 14px rgba(255,255,255,0.4);
+    }
+    .welcome {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(1.25rem, 3vw, 1.7rem);
+      color: var(--ink);
+      opacity: 0.85;
+      margin: 0.75rem 0 0;
+      text-shadow: 0 1px 8px rgba(255,255,255,0.5);
+    }
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1.5rem;
+      background: var(--cream);
     }
     .tagline {
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
       font-size: clamp(1.5rem, 4vw, 2.25rem);
       color: var(--ink);
-      opacity: 0.7;
+      opacity: 0.65;
       text-align: center;
       margin: 0;
       max-width: 32ch;
       line-height: 1.3;
     }
     footer {
-      padding: 2rem 1.5rem 2.5rem;
+      padding: 1rem 1.5rem 3rem;
       text-align: center;
+      background: var(--cream);
+    }
+    .hint {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 0 0 1rem;
+      font-style: italic;
     }
     .director-card {
       display: inline-flex;
@@ -85,7 +107,7 @@
       background: var(--paper);
       border: 1px solid rgba(31,42,68,0.12);
       border-radius: 9999px;
-      padding: 0.6rem 1.25rem 0.6rem 0.6rem;
+      padding: 0.6rem 1.4rem 0.6rem 0.6rem;
       text-decoration: none;
       color: var(--ink);
       transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
@@ -97,7 +119,7 @@
       box-shadow: 0 6px 16px rgba(0,0,0,0.1);
     }
     .director-card img {
-      height: 40px;
+      height: 44px;
       width: auto;
       display: block;
     }
@@ -105,7 +127,7 @@
       text-align: left;
       line-height: 1.2;
     }
-    .director-card .eyebrow {
+    .director-card .director-eyebrow {
       font-size: 0.65rem;
       font-weight: 600;
       letter-spacing: 0.2em;
@@ -115,23 +137,18 @@
     }
     .director-card .name {
       font-family: 'Caveat', cursive;
-      font-size: 1.6rem;
+      font-size: 1.7rem;
       color: var(--ink);
       line-height: 1;
       margin-top: 0.1rem;
       display: block;
-    }
-    .hint {
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin: 0 0 1rem;
-      font-style: italic;
     }
   </style>
 </head>
 <body>
   <div class="page">
     <header class="hero">
+      <p class="eyebrow">Hamburg</p>
       <h1 class="logo">Thielestudios</h1>
       <p class="welcome">Willkommen!</p>
     </header>
@@ -145,7 +162,7 @@
       <a class="director-card" href="https://www.deinmirko.de" target="_blank" rel="noreferrer">
         <img src="./bodie.png" alt="Mirko" />
         <span class="text">
-          <span class="eyebrow">Studiodirektor</span>
+          <span class="director-eyebrow">Studiodirektor</span>
           <span class="name">Mirko</span>
         </span>
       </a>
